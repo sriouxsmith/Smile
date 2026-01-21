@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Smile</title>
+
+    <link rel="stylesheet" href="css/overlay.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <div id="game-container"></div>
+
+    <div id="controls">
+      <h3>How To</h3>
+
+      <p>W, A, S, D to move, mouse to turn, R to look behind you.</p>
+      <p>Collect the tokens and avoid the entities chasing you.</p>
+
+      <h3>Settings</h3>
+
+      <table>
+        <tr>
+        </tr>
+      <label>
+        Sensitivity
+        <input id="ctrl-sensitivity" type="range" min="0.25" max="1" step="0.05" value="0.5" />
+      </label>
+
+      <label>
+        Token auto-spawn timeout (s)
+        <input id="ctrl-token-spawn-timeout" type="number" min="0" value="15" />
+      </label>
+
+      <label>
+        Entity auto-spawn timeout (s)
+        <input id="ctrl-entity-spawn-timeout" type="number" min="0" value="30" />
+      </label>
+
+      <label>
+        Entity auto-spawn chance
+        <input id="ctrl-entity-spawn-chance" type="range" min="0" max="1" step="0.01" value="0.5" />
+      </label>
+
+      <label>
+        Render columns
+        <input id="ctrl-render-columns" type="range" min="20" max="1260" value="420" />
+      </label>
+
+      <label>
+        Field of view
+        <input id="ctrl-fov" type="range" min="45" max="120" value="80" />
+      </label>
+
+      <label>
+        Fog distance
+        <input id="ctrl-fog-distance" type="range" min="1" value="8" />
+      </label>
+      </table>
+
+      <label>
+        <input type="checkbox" id="ctrl-minimap" />
+        Minimap
+      </label>
+
+      <label>
+        <input type="checkbox" id="ctrl-minimap-entities" />
+        Entities on minimap
+      </label>
+
+      <label>
+        <input type="checkbox" id="ctrl-minimap-tokens" />
+        Tokens on minimap
+      </label>
+
+      <label>
+        <input type="checkbox" id="ctrl-show-debug" />
+        Show debug information
+      </label>
+
+      <button id="btn-default">Default settings</button>
+      <button id="btn-everything">Turn on everything</button>
+    </div>
+  </body>
+</html>
